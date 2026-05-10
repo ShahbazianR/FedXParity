@@ -4,7 +4,7 @@ This repository contains the strictly aligned simulation engine and synthetic da
 
 As demonstrated in our paper, regularizing feature attributions across demographic groups not only reduces explanation disparities (Attribution Gap) but also significantly improves group fairness (EoO Gap) and acts as a gradient-smoothing defense against Membership Inference Attacks (MIAs).
 
-## Key Findings (Validated 2026)
+## Key Findings 
 
 Our framework achieved a superior Pareto frontier in extreme Non-IID scenarios (100 nodes, $\alpha=0.1$):
 - **75% Reduction in EoO Gap** (0.0040 vs 0.0164 for FedAvg).
@@ -62,7 +62,7 @@ If you use this code or our findings in your research, please cite:
 @article{shahbazian2026fedxparity,
   title={FedXParity: A Unified Framework for Fairness, Privacy, and Explainability in Federated Learning},
   author={Shahbazian, Reza and Spathoulas, Georgios and Akbarzadeh, Aida},
-  journal={arXiv preprint arXiv:2603.29818},
+  journal={....},
   year={2026}
 }
 ```
