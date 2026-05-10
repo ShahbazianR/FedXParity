@@ -45,7 +45,7 @@ Lambda     | Accuracy   | AttrGap    | Privacy Risk
 0.0        | 0.8270     | 0.2402     | 0.0000    
 1.0        | 0.6795     | 0.0919     | 0.0000    
 ```
-*(Note: Privacy Risk requires highly overfitted real-world data like Folktables/CelebA to register above 0.0, as discussed in the paper's limitations section).*
+*(Note: Privacy Risk requires highly overfitted real-world data like Folktables/CelebA to register above 0.0, as discussed in the paper).*
 
 ## Methodological Highlights
 
