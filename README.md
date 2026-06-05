@@ -1,8 +1,15 @@
 # FedXParity: Unified Fairness, Privacy, and Explainability in Federated Learning
 
-This repository provides the official implementation of **FedXParity**, a Federated Learning (FL) framework designed to jointly optimize for accuracy, group fairness, explanatory fairness, and data privacy. 
+This repository contains the strictly aligned simulation engine and synthetic dataset generation for **FedXParity**, a novel Federated Learning framework that utilizes Maximum Mean Discrepancy (MMD) on Integrated Gradients to enforce both predictive and explanatory fairness.
 
-FedXParity utilizes a novel local regularizer based on **Maximum Mean Discrepancy (MMD)** applied to **Integrated Gradients** attribution distributions. This ensures that the model's reasoning process is equitable across sensitive groups (e.g., race or hardware revisions) while providing a natural gradient-smoothing defense against Membership Inference Attacks (MIAs).
+As demonstrated in our paper, regularizing feature attributions across demographic groups not only reduces explanation disparities (Attribution Gap) but also significantly improves group fairness (EoO Gap) and acts as a gradient-smoothing defense against Membership Inference Attacks (MIAs).
+
+## Key Findings (Validated 2026)
+
+Our framework achieved a superior Pareto frontier in extreme Non-IID scenarios (100 nodes, $\alpha=0.1$):
+- **75% Reduction in EoO Gap** (0.0040 vs 0.0164 for FedAvg).
+- **Superior Explanatory Fairness** (0.1536 Attribution Gap).
+- **High Utility Preservation** (80.5% - 85.0% Accuracy).
 
 ## Repository Structure
 
@@ -59,7 +66,7 @@ If you use this work, please cite:
 @inproceedings{shahbazian2026fedxparity,
   title={FedXParity: A Unified Framework for Fairness, Privacy, and Explainability in Federated Learning},
   author={Shahbazian, Reza and Spathoulas, Georgios and Akbarzadeh, Aida},
-  booktitle={MIST Workshop},
+  journal={arXiv preprint arXiv:2603.29818},
   year={2026}
 }
 ```
