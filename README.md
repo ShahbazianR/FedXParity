@@ -66,7 +66,7 @@ If you use this work, please cite:
 @inproceedings{shahbazian2026fedxparity,
   title={FedXParity: A Unified Framework for Fairness, Privacy, and Explainability in Federated Learning},
   author={Shahbazian, Reza and Spathoulas, Georgios and Akbarzadeh, Aida},
-  journal={arXiv preprint arXiv:2603.29818},
+  journal={...},
   year={2026}
 }
 ```
