@@ -59,8 +59,11 @@ python3 fedxparity_engine.py --scenario cps_non-iid_100nodes --clients 100 --rou
 2.  **Attribution Gap ($\Delta_{Attr}$)**: The $L_1$ distance between the mean feature importance vectors of each group.
 3.  **Privacy Risk**: The advantage of a threshold-based Membership Inference Attacker over a random guess (0.5).
 
-## Citation
+## Acknowledgement
+This project, XAI-Driven Trustworthiness in Federated AI, has received funding from the European Union, via the oc4-2025-TES-02 issued and im-
+plemented by the ENFIELD project, under the grant agreement No 101120657.
 
+## Citation
 If you use this work, please cite:
 ```bibtex
 @inproceedings{shahbazian2026fedxparity,
